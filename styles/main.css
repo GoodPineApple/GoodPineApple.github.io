@@ -1,7 +1,7 @@
 :root {
   --ink: #17181c;
   --dim: #5c616c;
-  --faint: #8a8f99;
+  --faint: #686d78;
   --hairline: #e7e6e2;
   --bg: #fdfdfb;
   --tint: #f5f4f0;
@@ -356,7 +356,7 @@ h2 {
   transition: color 0.15s;
 }
 .footer-sub a:hover { color: #fff; }
-.copyright { margin-top: 90px; font-size: 0.92rem; color: rgba(255, 255, 255, 0.35); }
+.copyright { margin-top: 90px; font-size: 0.92rem; color: rgba(255, 255, 255, 0.55); }
 
 /* =========================================================
    Breakpoints · 소풍 사이트와 유사한 단계형 스케일
