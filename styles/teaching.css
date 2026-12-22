@@ -34,7 +34,7 @@ a.accent { color: var(--accent); font-weight: 600; }
 }
 .t-facts {
   margin-top: 64px; padding-top: 34px; border-top: 1px solid var(--hairline);
-  display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px;
 }
 .t-facts div { display: flex; flex-direction: column; gap: 4px; }
 .t-facts strong {
